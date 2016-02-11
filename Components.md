@@ -117,15 +117,39 @@ If S receives HIGH while R receives LOW, Q outputs HIGH and stays HIGH when S re
 If R receives HIGH while S receives LOW, Q outputs LOW and stays LOW when R returns to LOW. 
 The state is maintained when both R and S receive LOW.
 
+| S | R | Next Q |
+|:--:|:--:|:--:|
+| 0| 0 | Q ("hold state")|
+| 0| 1 | 0 ("reset")|
+| 1| 0 | 1 ("set")|
+| 1| 1 | not allowed| 
+
 ## T flip-flop
 ![](http://i.imgur.com/SkjkSLj.png)
+
 If T receives HIGH, the flip-flop changes the output. If T receives LOW, the flip-flop holds the previous output.
 
+| T | Q | Next Q |
+|:--:|:--:|:--:|
+| 0| 0 | 0 ("hold state")|
+| 0| 1 | 1 ("hold state")|
+| 1| 0 | 1 ("toggle")|
+| 1| 1 | 0 ("toggle")| 
+
 ## JK flip-flop
+![](http://i.imgur.com/h4ocY4a.png)
+
 Hybrid of SR latch and T flip-flop. It extends the SR flip-flop's behaviour by interpreting J=K=HIGH as a T flip-flop-like toggle command.
+
+| J | K | Next Q |
+|:--:|:--:|:--:|
+| 0| 0 | Q ("hold state")|
+| 0| 1 | 0 ("reset")|
+| 1| 0 | 1 ("set")|
+| 1| 1 | !Q ("toggle") | 
 
 # Utils
 ## Label
-Labels are used to display text. The text can be changed using the context menu.
-
 ![](http://i.imgur.com/3I8ffnC.png)
+
+Labels are used to display text. The text can be changed using the context menu.
