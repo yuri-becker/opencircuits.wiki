@@ -148,6 +148,31 @@ Hybrid of SR latch and T flip-flop. It extends the SR flip-flop's behaviour by i
 | 1| 0 | 1 ("set")|
 | 1| 1 | !Q ("toggle") | 
 
+#Multiplexing
+##Multiplexer
+![](http://i.imgur.com/wo3FUq8.png)
+
+With a multiplexer, one of the input signals can be forwarded to the output using the selection inputs at the bottom.
+
+| Left sel | Right sel | Selected input |
+|:--:|:--:|:--:|
+| 0| 0 | A |
+| 0| 1 | B |
+| 1| 0 | C |
+| 1| 1 | D | 
+
+##Demultiplexer
+![](http://i.imgur.com/OJy9xPn.png)
+
+With a demultiplexer, which is basically the opposite of a multiplexer, the input can be forwarded to one of the outputs using the selection inputs at the bottom.
+
+| Left sel | Right sel | Selected output|
+|:--:|:--:|:--:|
+| 0| 0 | A |
+| 0| 1 | B |
+| 1| 0 | C |
+| 1| 1 | D | 
+
 # Utils
 ## Label
 ![](http://i.imgur.com/3I8ffnC.png)
