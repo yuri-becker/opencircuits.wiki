@@ -124,17 +124,15 @@ The state is maintained when both R and S receive LOW.
 | 1| 0 | 1 ("set")|
 | 1| 1 | not allowed| 
 
-## T flip-flop
-![](http://i.imgur.com/SkjkSLj.png)
+## Gated SR NOR latch
+![](http://i.imgur.com/YxG9gzV.png)
 
-If T receives HIGH, the flip-flop changes the output. If T receives LOW, the flip-flop holds the previous output.
+Adds a gate to the SR NOR latch.
 
-| T | Q | Next Q |
-|:--:|:--:|:--:|
-| 0| 0 | 0 ("hold state")|
-| 0| 1 | 1 ("hold state")|
-| 1| 0 | 1 ("toggle")|
-| 1| 1 | 0 ("toggle")| 
+| E | Behaviour |
+|:--:|:--:|
+| 0 | none (keep state) | 
+| 1 | same as SR NOR latch |
 
 ## JK flip-flop
 ![](http://i.imgur.com/h4ocY4a.png)
@@ -147,6 +145,28 @@ Hybrid of SR latch and T flip-flop. It extends the SR flip-flop's behaviour by i
 | 0| 1 | 0 ("reset")|
 | 1| 0 | 1 ("set")|
 | 1| 1 | !Q ("toggle") | 
+
+## Gated JK flip-flop
+![](http://i.imgur.com/5f4bXeu.png)
+
+Adds a gate to the JK flip-flop.
+
+| E | Behaviour |
+|:--:|:--:|
+| 0 | none (keep state) | 
+| 1 | same as JK flip-flop |
+
+## T flip-flop
+![](http://i.imgur.com/SkjkSLj.png)
+
+If T receives HIGH, the flip-flop changes the output. If T receives LOW, the flip-flop holds the previous output.
+
+| T | Q | Next Q |
+|:--:|:--:|:--:|
+| 0| 0 | 0 ("hold state")|
+| 0| 1 | 1 ("hold state")|
+| 1| 0 | 1 ("toggle")|
+| 1| 1 | 0 ("toggle")| 
 
 #Multiplexing
 ##Multiplexer
