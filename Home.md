@@ -5,6 +5,8 @@ OpenCircuits allows you to plan and simulate digital circuits in an easy-to-unde
 
 As of now, there is only a minimal set of Components and features available, but the application is ready for productive use.
 
+![](http://www.cubicvoxel.de/wp-content/uploads/2016/02/OpenCircuits_1.png)
+
 # Installation
 **Linux 32bit and 64bit**
 
@@ -33,3 +35,5 @@ Components can be moved around on the workspace. They have a context-menu which 
 The Components have lines on their sides and sometimes on their bottoms. These are sockets: You can connect two sockets via clicking on one and then clicking on the one you want to connect it with.
 
 You can test your Circuit with pressing F5 or clicking the start button. Use LEDs to visualise some HIGH-states and use push-buttons and switches to provide live-interaction.
+
+There is also a small set of examples in your installation directory.
