@@ -30,7 +30,7 @@ For other platforms, you need to compile OpenCircuits from the source files your
 
 After launching the application, you see the component-catalog on the right and the workspace on the left. You can drag-and-drop components from the catalog into the workspace. Perform a right-click on a component in the catalog and select "What's this?" to open the wiki.
 
-Components can be moved around on the workspace. They have a context-menu which are opened on a right click, from there you can change some of it's properties. Select multiple components at once with a rectangular selection or CTRL + left mouse-button. With that, you can move all of the selected components and change their properties using the context menu. Selections can also be cutted / copied (context menu or keyboard) and pasted (workspace's context menu or keyboard).
+Components can be moved around on the workspace. They have a context-menu which are opened on a right click, from there you can change some of its properties. Select multiple components at once with a rectangular selection or CTRL + left mouse-button. With that, you can move all of the selected components and change their properties using the context menu. Selections can also be cutted / copied (context menu or keyboard) and pasted (workspace's context menu or keyboard).
 
 The Components have lines on their sides and sometimes on their bottoms. These are sockets: You can connect two sockets via clicking on one and then clicking on the one you want to connect it with.
 
