@@ -168,8 +168,8 @@ If T receives HIGH, the flip-flop changes the output. If T receives LOW, the fli
 | 1| 0 | 1 ("toggle")|
 | 1| 1 | 0 ("toggle")| 
 
-#Multiplexing
-##Multiplexer
+# Multiplexing
+## Multiplexer
 ![](http://i.imgur.com/wo3FUq8.png)
 
 With a multiplexer, one of the input signals can be forwarded to the output using the selection inputs at the bottom.
@@ -181,7 +181,7 @@ With a multiplexer, one of the input signals can be forwarded to the output usin
 | 1| 0 | C |
 | 1| 1 | D | 
 
-##Demultiplexer
+## Demultiplexer
 ![](http://i.imgur.com/OJy9xPn.png)
 
 With a demultiplexer, which is basically the opposite of a multiplexer, the input can be forwarded to one of the outputs using the selection inputs at the bottom.
